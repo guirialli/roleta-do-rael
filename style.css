@@ -1,0 +1,112 @@
+body {
+    background-color: #000; /* Preto */
+    color: #fff; /* Branco */
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    gap: 50px;
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #5c16ea; /* Roxo */
+}
+
+.wheel-section {
+    position: relative;
+    display: inline-block;
+}
+
+#canvas {
+    border: 5px solid #5c16ea;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #5c16ea;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover { background-color: #4c3aae; }
+
+.controls { width: 300px; }
+
+.input-group { display: flex; gap: 5px; margin-bottom: 20px; }
+
+input {
+    background: #222;
+    border: 1px solid #5c16ea;
+    color: white;
+    padding: 8px;
+    flex-grow: 1;
+}
+
+ul { list-style: none; padding: 0; max-height: 200px; overflow-y: auto; }
+
+li {
+    background: #1a1a1a;
+    margin-bottom: 5px;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    border-left: 3px solid #5c16ea;
+}
+
+.io-buttons { margin-top: 20px; display: flex; gap: 10px; }
+
+.btn-secondary { background-color: #333; border: 1px solid #fff; }
+
+/* Adicione isso ao seu style.css */
+
+.wheel-section {
+    position: relative; /* Necessário para posicionar a seta */
+    display: inline-block;
+}
+
+.pointer {
+    width: 0; 
+    height: 0; 
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 30px solid #8a2be2; /* Roxo vibrante */
+    position: absolute;
+    top: -10px; /* Ajuste para encostar na borda da roleta */
+    left: 42%;
+    transform: translateX(-50%);
+    z-index: 10;
+    filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 0.3));
+}
+
+
+/* Estilo do Rodapé */
+.footer {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 5rem;
+    letter-spacing: 1px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.rael {
+    color: #5c16ea; /* O roxo específico que você pediu */
+}
+
+.tech {
+    color: #ffffff; /* Branco */
+}

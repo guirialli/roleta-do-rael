@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Roleta Russa de Distros</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="wheel-section">
+            <div class="pointer"></div>
+            <canvas id="canvas" width="400" height="400"></canvas>
+            <button id="spin">GIRAR</button>
+        </div>
+
+        <div class="controls">
+            <h2>Gerenciar Itens</h2>
+            <div class="input-group">
+                <input type="text" id="item-text" placeholder="Nome do item">
+                <button onclick="addItem()">Adicionar</button>
+            </div>
+            
+            <ul id="item-list"></ul>
+
+            <div class="io-buttons">
+                <button class="btn-secondary" onclick="exportToJson()">Salvar Roleta</button>
+                <input type="file" id="import-file" style="display:none" onchange="importFromJson(event)">
+                <button class="btn-secondary" onclick="document.getElementById('import-file').click()">Importar Roleta</button>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <span class="rael">Raell</span> <span class="tech">Tech</span>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
